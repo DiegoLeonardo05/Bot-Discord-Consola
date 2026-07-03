@@ -1,0 +1,77 @@
+# ============================================================
+# GITIGNORE - Entrega Final: Sistema Predictivo Inteligente
+#
+# SI se sube a GitHub (necesario para que el proyecto corra):
+#   - Codigo fuente: main.py, app/, bot/, core/, dashboard/,
+#     ml/, storage/, tests/
+#   - Modelos entrenados: models/ (.joblib y sus metricas;
+#     la rubrica pide el modelo junto al codigo)
+#   - Reportes EDA precalculados: data/eda/ (los usa el dashboard)
+#   - Configuracion del sistema: data/config/
+#   - requirements.txt, .env.example, docs/
+#
+# NO se sube (material interno, datos generados o privados):
+#   - Ver secciones de abajo
+# ============================================================
+
+# --- Material interno del equipo (nombres, consignas, borradores) ---
+Actividad/
+Especificaciones MD/
+COMO_EJECUTAR.md
+
+# --- Herramientas de desarrollo local ---
+.claude/
+CLAUDE.md
+.cursor/
+.aider*
+.copilot/
+
+# --- Secretos ---
+.env
+*.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Entornos virtuales ---
+venv/
+.venv/
+.venv-linux/
+env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Datos generados en ejecucion (se recrean solos) ---
+data/runtime/
+data/nltk_data/
+logs/
+*.jsonl
+*.log
+
+# --- Dataset crudo (66 MB; solo para reentrenar, se descarga de Kaggle) ---
+# El README explica de donde bajarlo; el modelo entrenado ya va en models/
+data/dataset/*
+!data/dataset/README.md
+
+# --- Pytest / cobertura ---
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*

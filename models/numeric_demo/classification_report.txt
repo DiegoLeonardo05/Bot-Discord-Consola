@@ -1,0 +1,10 @@
+Numeric demo trained_at: 2026-06-20T02:32:37.729765+00:00
+
+              precision    recall  f1-score   support
+
+      limpio       0.91      0.99      0.95     28670
+      toxico       0.68      0.10      0.18      3245
+
+    accuracy                           0.90     31915
+   macro avg       0.79      0.55      0.56     31915
+weighted avg       0.88      0.90      0.87     31915

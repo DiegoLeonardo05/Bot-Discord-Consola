@@ -1,0 +1,26 @@
+{
+  "model_type": "numeric_mlp_5features",
+  "features": [
+    "len_chars",
+    "n_palabras",
+    "n_mayusculas",
+    "ratio_mayus",
+    "n_signos"
+  ],
+  "target": "es_toxico (cualquier etiqueta activa)",
+  "dataset_size": 159571,
+  "train_size": 127656,
+  "test_size": 31915,
+  "positives_ratio": 0.1017,
+  "accuracy": 0.9037,
+  "precision": 0.6755,
+  "recall": 0.1026,
+  "f1": 0.1782,
+  "overfit_gap_f1": -0.0056,
+  "hidden_layer_sizes": [
+    16,
+    8
+  ],
+  "trained_at": "2026-06-20T02:32:37.729765+00:00",
+  "sklearn_version": "1.8.0"
+}

@@ -1,0 +1,186 @@
+{
+  "n_rows": 159571,
+  "n_cols": 8,
+  "cumple_minimo_1000": true,
+  "nulls": {
+    "id": 0,
+    "comment_text": 0,
+    "toxic": 0,
+    "severe_toxic": 0,
+    "obscene": 0,
+    "threat": 0,
+    "insult": 0,
+    "identity_hate": 0
+  },
+  "empty_comment": 0,
+  "duplicates": {
+    "full_rows": 0,
+    "comment_text": 0
+  },
+  "rows_removed_by_cleaning": 0,
+  "label_balance": {
+    "toxic": {
+      "positivos": 15294,
+      "proporcion": 0.0958
+    },
+    "severe_toxic": {
+      "positivos": 1595,
+      "proporcion": 0.01
+    },
+    "obscene": {
+      "positivos": 8449,
+      "proporcion": 0.0529
+    },
+    "threat": {
+      "positivos": 478,
+      "proporcion": 0.003
+    },
+    "insult": {
+      "positivos": 7877,
+      "proporcion": 0.0494
+    },
+    "identity_hate": {
+      "positivos": 1405,
+      "proporcion": 0.0088
+    },
+    "comentarios_limpios": {
+      "positivos": 143346,
+      "proporcion": 0.8983
+    }
+  },
+  "cooccurrence": {
+    "toxic": {
+      "toxic": 15294,
+      "severe_toxic": 1595,
+      "obscene": 7926,
+      "threat": 449,
+      "insult": 7344,
+      "identity_hate": 1302
+    },
+    "severe_toxic": {
+      "toxic": 1595,
+      "severe_toxic": 1595,
+      "obscene": 1517,
+      "threat": 112,
+      "insult": 1371,
+      "identity_hate": 313
+    },
+    "obscene": {
+      "toxic": 7926,
+      "severe_toxic": 1517,
+      "obscene": 8449,
+      "threat": 301,
+      "insult": 6155,
+      "identity_hate": 1032
+    },
+    "threat": {
+      "toxic": 449,
+      "severe_toxic": 112,
+      "obscene": 301,
+      "threat": 478,
+      "insult": 307,
+      "identity_hate": 98
+    },
+    "insult": {
+      "toxic": 7344,
+      "severe_toxic": 1371,
+      "obscene": 6155,
+      "threat": 307,
+      "insult": 7877,
+      "identity_hate": 1160
+    },
+    "identity_hate": {
+      "toxic": 1302,
+      "severe_toxic": 313,
+      "obscene": 1032,
+      "threat": 98,
+      "insult": 1160,
+      "identity_hate": 1405
+    }
+  },
+  "numeric_features_stats": {
+    "len_chars": {
+      "mean": 394.0732,
+      "std": 590.7203,
+      "min": 6.0,
+      "p25": 96.0,
+      "p50": 205.0,
+      "p75": 435.0,
+      "max": 5000.0
+    },
+    "n_palabras": {
+      "mean": 67.2735,
+      "std": 99.2307,
+      "min": 1.0,
+      "p25": 17.0,
+      "p50": 36.0,
+      "p75": 75.0,
+      "max": 1411.0
+    },
+    "n_mayusculas": {
+      "mean": 17.1596,
+      "std": 96.5281,
+      "min": 0.0,
+      "p25": 3.0,
+      "p50": 7.0,
+      "p75": 15.0,
+      "max": 4960.0
+    },
+    "ratio_mayus": {
+      "mean": 0.0695,
+      "std": 0.1248,
+      "min": 0.0,
+      "p25": 0.0267,
+      "p50": 0.0414,
+      "p75": 0.065,
+      "max": 1.0
+    },
+    "n_signos": {
+      "mean": 15.9863,
+      "std": 36.6447,
+      "min": 0.0,
+      "p25": 4.0,
+      "p50": 8.0,
+      "p75": 17.0,
+      "max": 4942.0
+    }
+  },
+  "n_outliers_longitud": 14658,
+  "train_size": 127656,
+  "test_size": 31915,
+  "representatividad": {
+    "toxic": {
+      "train_proporcion": 0.0959,
+      "test_proporcion": 0.0958,
+      "diferencia_abs": 0.0001
+    },
+    "severe_toxic": {
+      "train_proporcion": 0.01,
+      "test_proporcion": 0.0101,
+      "diferencia_abs": 0.0001
+    },
+    "obscene": {
+      "train_proporcion": 0.0528,
+      "test_proporcion": 0.0537,
+      "diferencia_abs": 0.001
+    },
+    "threat": {
+      "train_proporcion": 0.0032,
+      "test_proporcion": 0.0023,
+      "diferencia_abs": 0.0008
+    },
+    "insult": {
+      "train_proporcion": 0.0491,
+      "test_proporcion": 0.0506,
+      "diferencia_abs": 0.0015
+    },
+    "identity_hate": {
+      "train_proporcion": 0.0087,
+      "test_proporcion": 0.0092,
+      "diferencia_abs": 0.0005
+    }
+  },
+  "dataset_size": 159571,
+  "generated_at": "2026-06-20T02:30:42.615683+00:00",
+  "pandas_version": "3.0.2"
+}

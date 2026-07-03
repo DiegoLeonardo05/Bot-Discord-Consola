@@ -1,0 +1,408 @@
+{
+  "winner": "mlp_B_medium",
+  "baseline_logreg": {
+    "model_type": "logreg",
+    "hidden_layer_sizes": null,
+    "train": {
+      "subset_accuracy": 0.9255,
+      "precision_micro": 0.9005,
+      "recall_micro": 0.5947,
+      "f1_micro": 0.7163,
+      "precision_macro": 0.8067,
+      "recall_macro": 0.4141,
+      "f1_macro": 0.5225,
+      "per_label": {
+        "toxic": {
+          "precision": 0.9349,
+          "recall": 0.6493,
+          "f1": 0.7664,
+          "support": 12238
+        },
+        "severe_toxic": {
+          "precision": 0.5925,
+          "recall": 0.2363,
+          "f1": 0.3378,
+          "support": 1274
+        },
+        "obscene": {
+          "precision": 0.9284,
+          "recall": 0.6801,
+          "f1": 0.7851,
+          "support": 6734
+        },
+        "threat": {
+          "precision": 0.7692,
+          "recall": 0.1238,
+          "f1": 0.2132,
+          "support": 404
+        },
+        "insult": {
+          "precision": 0.8476,
+          "recall": 0.5639,
+          "f1": 0.6773,
+          "support": 6263
+        },
+        "identity_hate": {
+          "precision": 0.7672,
+          "recall": 0.2313,
+          "f1": 0.3555,
+          "support": 1111
+        }
+      }
+    },
+    "test": {
+      "subset_accuracy": 0.9196,
+      "precision_micro": 0.8809,
+      "recall_micro": 0.5563,
+      "f1_micro": 0.6819,
+      "precision_macro": 0.7682,
+      "recall_macro": 0.377,
+      "f1_macro": 0.4818,
+      "per_label": {
+        "toxic": {
+          "precision": 0.9123,
+          "recall": 0.6165,
+          "f1": 0.7358,
+          "support": 3056
+        },
+        "severe_toxic": {
+          "precision": 0.5538,
+          "recall": 0.2243,
+          "f1": 0.3193,
+          "support": 321
+        },
+        "obscene": {
+          "precision": 0.9212,
+          "recall": 0.6408,
+          "f1": 0.7558,
+          "support": 1715
+        },
+        "threat": {
+          "precision": 0.6364,
+          "recall": 0.0946,
+          "f1": 0.1647,
+          "support": 74
+        },
+        "insult": {
+          "precision": 0.821,
+          "recall": 0.5087,
+          "f1": 0.6282,
+          "support": 1614
+        },
+        "identity_hate": {
+          "precision": 0.7647,
+          "recall": 0.1769,
+          "f1": 0.2873,
+          "support": 294
+        }
+      }
+    },
+    "overfit_gap_f1_macro": 0.0407
+  },
+  "mlp_A_shallow": {
+    "model_type": "mlp",
+    "hidden_layer_sizes": [
+      64
+    ],
+    "train": {
+      "subset_accuracy": 0.9252,
+      "precision_micro": 0.8622,
+      "recall_micro": 0.6433,
+      "f1_micro": 0.7368,
+      "precision_macro": 0.6553,
+      "recall_macro": 0.3932,
+      "f1_macro": 0.456,
+      "per_label": {
+        "toxic": {
+          "precision": 0.9008,
+          "recall": 0.7243,
+          "f1": 0.803,
+          "support": 12238
+        },
+        "severe_toxic": {
+          "precision": 0.5756,
+          "recall": 0.2151,
+          "f1": 0.3131,
+          "support": 1274
+        },
+        "obscene": {
+          "precision": 0.877,
+          "recall": 0.7306,
+          "f1": 0.7971,
+          "support": 6734
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 404
+        },
+        "insult": {
+          "precision": 0.797,
+          "recall": 0.6219,
+          "f1": 0.6987,
+          "support": 6263
+        },
+        "identity_hate": {
+          "precision": 0.7812,
+          "recall": 0.0675,
+          "f1": 0.1243,
+          "support": 1111
+        }
+      }
+    },
+    "test": {
+      "subset_accuracy": 0.9164,
+      "precision_micro": 0.839,
+      "recall_micro": 0.5834,
+      "f1_micro": 0.6882,
+      "precision_macro": 0.6559,
+      "recall_macro": 0.3578,
+      "f1_macro": 0.4252,
+      "per_label": {
+        "toxic": {
+          "precision": 0.8672,
+          "recall": 0.6558,
+          "f1": 0.7468,
+          "support": 3056
+        },
+        "severe_toxic": {
+          "precision": 0.5891,
+          "recall": 0.2368,
+          "f1": 0.3378,
+          "support": 321
+        },
+        "obscene": {
+          "precision": 0.863,
+          "recall": 0.6647,
+          "f1": 0.751,
+          "support": 1715
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 74
+        },
+        "insult": {
+          "precision": 0.7827,
+          "recall": 0.5558,
+          "f1": 0.65,
+          "support": 1614
+        },
+        "identity_hate": {
+          "precision": 0.8333,
+          "recall": 0.034,
+          "f1": 0.0654,
+          "support": 294
+        }
+      }
+    },
+    "overfit_gap_f1_macro": 0.0308
+  },
+  "mlp_B_medium": {
+    "model_type": "mlp",
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "train": {
+      "subset_accuracy": 0.9326,
+      "precision_micro": 0.8667,
+      "recall_micro": 0.7113,
+      "f1_micro": 0.7814,
+      "precision_macro": 0.6577,
+      "recall_macro": 0.463,
+      "f1_macro": 0.5232,
+      "per_label": {
+        "toxic": {
+          "precision": 0.922,
+          "recall": 0.7655,
+          "f1": 0.8365,
+          "support": 12238
+        },
+        "severe_toxic": {
+          "precision": 0.5483,
+          "recall": 0.2229,
+          "f1": 0.317,
+          "support": 1274
+        },
+        "obscene": {
+          "precision": 0.9007,
+          "recall": 0.8215,
+          "f1": 0.8593,
+          "support": 6734
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 404
+        },
+        "insult": {
+          "precision": 0.7665,
+          "recall": 0.7132,
+          "f1": 0.7389,
+          "support": 6263
+        },
+        "identity_hate": {
+          "precision": 0.8086,
+          "recall": 0.2547,
+          "f1": 0.3874,
+          "support": 1111
+        }
+      }
+    },
+    "test": {
+      "subset_accuracy": 0.9184,
+      "precision_micro": 0.8283,
+      "recall_micro": 0.6207,
+      "f1_micro": 0.7097,
+      "precision_macro": 0.6448,
+      "recall_macro": 0.3995,
+      "f1_macro": 0.4688,
+      "per_label": {
+        "toxic": {
+          "precision": 0.8644,
+          "recall": 0.6571,
+          "f1": 0.7466,
+          "support": 3056
+        },
+        "severe_toxic": {
+          "precision": 0.5847,
+          "recall": 0.215,
+          "f1": 0.3144,
+          "support": 321
+        },
+        "obscene": {
+          "precision": 0.8707,
+          "recall": 0.7224,
+          "f1": 0.7897,
+          "support": 1715
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 74
+        },
+        "insult": {
+          "precision": 0.7456,
+          "recall": 0.6357,
+          "f1": 0.6863,
+          "support": 1614
+        },
+        "identity_hate": {
+          "precision": 0.8033,
+          "recall": 0.1667,
+          "f1": 0.2761,
+          "support": 294
+        }
+      }
+    },
+    "overfit_gap_f1_macro": 0.0544
+  },
+  "mlp_C_deep": {
+    "model_type": "mlp",
+    "hidden_layer_sizes": [
+      256,
+      128,
+      64
+    ],
+    "train": {
+      "subset_accuracy": 0.9256,
+      "precision_micro": 0.8548,
+      "recall_micro": 0.6536,
+      "f1_micro": 0.7408,
+      "precision_macro": 0.5124,
+      "recall_macro": 0.3779,
+      "f1_macro": 0.4176,
+      "per_label": {
+        "toxic": {
+          "precision": 0.9121,
+          "recall": 0.713,
+          "f1": 0.8004,
+          "support": 12238
+        },
+        "severe_toxic": {
+          "precision": 0.5391,
+          "recall": 0.1028,
+          "f1": 0.1727,
+          "support": 1274
+        },
+        "obscene": {
+          "precision": 0.8702,
+          "recall": 0.7848,
+          "f1": 0.8253,
+          "support": 6734
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 404
+        },
+        "insult": {
+          "precision": 0.7528,
+          "recall": 0.6665,
+          "f1": 0.707,
+          "support": 6263
+        },
+        "identity_hate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1111
+        }
+      }
+    },
+    "test": {
+      "subset_accuracy": 0.918,
+      "precision_micro": 0.8366,
+      "recall_micro": 0.5957,
+      "f1_micro": 0.6959,
+      "precision_macro": 0.527,
+      "recall_macro": 0.3495,
+      "f1_macro": 0.4021,
+      "per_label": {
+        "toxic": {
+          "precision": 0.8822,
+          "recall": 0.6423,
+          "f1": 0.7434,
+          "support": 3056
+        },
+        "severe_toxic": {
+          "precision": 0.6774,
+          "recall": 0.1308,
+          "f1": 0.2193,
+          "support": 321
+        },
+        "obscene": {
+          "precision": 0.8565,
+          "recall": 0.7137,
+          "f1": 0.7786,
+          "support": 1715
+        },
+        "threat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 74
+        },
+        "insult": {
+          "precision": 0.7456,
+          "recall": 0.6103,
+          "f1": 0.6712,
+          "support": 1614
+        },
+        "identity_hate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 294
+        }
+      }
+    },
+    "overfit_gap_f1_macro": 0.0155
+  }
+}

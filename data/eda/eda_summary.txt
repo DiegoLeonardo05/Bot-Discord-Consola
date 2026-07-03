@@ -1,0 +1,19 @@
+EDA Jigsaw Toxic Comment
+Filas: 159571
+Columnas: 8
+Cumple minimo 1000: True
+Nulos totales: 0
+Comentarios vacios: 0
+Duplicados completos: 0
+Duplicados comment_text: 0
+Filas que limpiaria: 0
+Comentarios limpios: 143346 (0.8983)
+Train/Test: 127656 / 31915
+
+Balance por etiqueta:
+- toxic: 15294 (0.0958)
+- obscene: 8449 (0.0529)
+- insult: 7877 (0.0494)
+- severe_toxic: 1595 (0.0100)
+- identity_hate: 1405 (0.0088)
+- threat: 478 (0.0030)

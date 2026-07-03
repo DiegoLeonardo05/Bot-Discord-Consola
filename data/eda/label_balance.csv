@@ -1,0 +1,8 @@
+label,positivos,proporcion
+toxic,15294,0.0958
+severe_toxic,1595,0.01
+obscene,8449,0.0529
+threat,478,0.003
+insult,7877,0.0494
+identity_hate,1405,0.0088
+comentarios_limpios,143346,0.8983

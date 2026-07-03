@@ -1,0 +1,23 @@
+{
+  "model_type": "tfidf_mlp_jigsaw",
+  "winner_key": "mlp_B_medium",
+  "hidden_layer_sizes": [
+    128,
+    64
+  ],
+  "vectorizer_max_features": 20000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "dataset_size": 159571,
+  "train_size": 127656,
+  "test_size": 31915,
+  "f1_macro_test": 0.4688,
+  "overfit_gap_f1_macro": 0.0544,
+  "nlp_pipeline": "nltk",
+  "nlp_mode": "stem",
+  "nlp_stem_lang": "english",
+  "trained_at": "2026-06-20T02:44:12.913416+00:00",
+  "sklearn_version": "1.8.0"
+}

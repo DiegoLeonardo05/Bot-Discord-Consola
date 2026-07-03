@@ -1,0 +1,11 @@
+discord.py>=2.3.0
+python-dotenv>=1.0.0
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+streamlit>=1.30
+pandas>=2.0
+plotly>=5.0
+# Version fijada: los modelos de models/ fueron entrenados con esta version
+scikit-learn==1.8.0
+joblib>=1.3.0
+nltk>=3.8
